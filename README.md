@@ -45,7 +45,7 @@ A person detected inside the restricted area triggers a visual alert.
 
 Person detection and tracking outside the restricted area.
 
-![Normal Monitoring](docs/screenshots/normal-monitoring.jpg)
+![Normal Monitoring](https://github.com/hamad-niaz/VisionGuard-AI/blob/main/docs/restricted-zone-alert.png)
 
 ### Event Monitoring Dashboard
 
