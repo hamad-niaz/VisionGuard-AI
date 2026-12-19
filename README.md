@@ -39,7 +39,7 @@ Camera Input → OpenCV → YOLOv8 Detection → ByteTrack Tracking → Restrict
 
 A person detected inside the restricted area triggers a visual alert.
 
-![Restricted Zone Alert](docs/screenshots/restricted-zone-alert.jpg)
+![Restricted Zone Alert](https://github.com/hamad-niaz/VisionGuard-AI/blob/main/docs/normal-monitoring.png)
 
 ### Normal Monitoring
 
