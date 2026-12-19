@@ -53,7 +53,7 @@ The FastAPI dashboard displays recorded intrusion events.
 
 ![Dashboard Records](docs/screenshots/dashboard-records-1.jpg)
 
-![Dashboard Records](docs/screenshots/dashboard-records-2.jpg)
+![Dashboard Records](https://github.com/hamad-niaz/VisionGuard-AI/blob/main/docs/dashboard-records-1.png)
 
 ## Project Structure
 
